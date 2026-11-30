@@ -32,6 +32,37 @@ pip install gymnasium numpy matplotlib
 ## Environment Description
 
 
+The **FrozenLake-v1** environment is a grid-based reinforcement learning environment provided by Gymnasium.
+
+The default 4 × 4 environment can be represented as:
+
+```text
+S F F F
+F H F H
+F F F H
+H F F G
+```
+
+Where:
+
+* **S** – Starting state
+* **F** – Frozen/safe tile
+* **H** – Hole
+* **G** – Goal
+
+The agent has four possible actions:
+
+| Action | Direction |
+| ------ | --------- |
+| 0      | Left      |
+| 1      | Down      |
+| 2      | Right     |
+| 3      | Up        |
+
+The objective is to move from the starting state to the goal without falling into a hole.
+
+In this implementation, `is_slippery=False` is used, making the environment deterministic.
+
 
 
 
