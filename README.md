@@ -131,7 +131,20 @@ $$
 
 ## Algorithm
 
-
+1. Initialize the FrozenLake environment.
+2. Initialize the Q-table with zeros.
+3. Set the learning rate $\alpha$, discount factor $\gamma$, and epsilon parameters.
+4. Generate a complete episode using the epsilon-greedy policy.
+5. Store the state, action, and reward for every step.
+6. Start from the last step of the episode.
+7. Calculate the return $G$ backwards.
+8. Update the corresponding Q-value using the Monte Carlo update rule.
+9. Decrease epsilon gradually.
+10. Repeat the process for the specified number of episodes.
+11. Extract the greedy policy from the learned Q-table.
+12. Calculate the state-value function.
+13. Display the final Q-table, state-value function, learned policy, and average reward.
+14. Plot the learning curve.
 
 ## Python Program
 
